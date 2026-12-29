@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap');
+
+  
+   *{
+    font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+   }
+
+    @theme {
+        --color-primary: #5044E5;
+    }
+
+    @custom-variant dark (&:Where(.dark, .dark *))
